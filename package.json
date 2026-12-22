@@ -21,7 +21,7 @@
     "@stripe/react-stripe-js": "^2.7.3",
     "@stripe/stripe-js": "^4.1.0",
     "@types/react-router-dom": "^5.3.3",
-    "axios": "^1.7.2",
+    "axios": "^1.21.0",
     "cloudinary": "^2.3.0",
     "dayjs": "^1.11.12",
     "framer-motion": "^11.3.8",
