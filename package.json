@@ -27,7 +27,7 @@
     "framer-motion": "^11.3.8",
     "html2canvas": "^1.4.1",
     "i": "^0.3.7",
-    "jspdf": "^2.5.1",
+    "jspdf": "^4.2.1",
     "loglevel": "^1.9.1",
     "lucide-react": "^0.402.0",
     "persist": "^0.2.7",
